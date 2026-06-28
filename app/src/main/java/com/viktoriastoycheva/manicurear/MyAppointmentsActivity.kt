@@ -45,7 +45,14 @@ class MyAppointmentsActivity : AppCompatActivity() {
         val userId = sessionManager.getUserId()
         if (userId == -1L) return
 
-        ApiClient.instance.getClientHistory(userId).enqueue(object : Callback<List<Appointment>> {
+        val isManicurist = sessionManager.getRole() == "ROLE_MANICURIST"
+        val call = if (isManicurist) {
+            ApiClient.instance.getManicuristAppointments(userId)
+        } else {
+            ApiClient.instance.getClientHistory(userId)
+        }
+
+        call.enqueue(object : Callback<List<Appointment>> {
             override fun onResponse(call: Call<List<Appointment>>, response: Response<List<Appointment>>) {
                 if (response.isSuccessful) {
                     val list = response.body() ?: emptyList()
@@ -53,7 +60,6 @@ class MyAppointmentsActivity : AppCompatActivity() {
                         tvEmptyState.visibility = View.VISIBLE
                     } else {
                         tvEmptyState.visibility = View.GONE
-                        // Сортираме ги така, че най-новите да са най-отгоре
                         adapter.updateList(list.sortedByDescending { it.startTime })
                     }
                 }
