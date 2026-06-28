@@ -1,0 +1,42 @@
+## Build outputs
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+## Gradle
+.gradle/
+/build/
+
+## Local configuration (machine-specific SDK path, etc.)
+local.properties
+
+## IntelliJ / Android Studio module files
+*.iml
+
+## IntelliJ / Android Studio IDE state (not shareable)
+/.idea/caches/
+/.idea/libraries/
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+/.idea/deploymentTargetSelector.xml
+
+## macOS
+.DS_Store
+
+## Capture/profiling output
+/captures/
+
+## Native build
+.externalNativeBuild/
+.cxx/
+
+## Signing keystores — never commit private keys
+*.jks
+*.keystore
+
+## Firebase / Google Services config (contains API keys)
+google-services.json

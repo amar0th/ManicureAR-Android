@@ -1,0 +1,52 @@
+<resources>
+    <string name="app_name">Manicure AR</string>
+
+    <string name="login_title">Manicure AR Login</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_password">Password</string>
+    <string name="btn_login">Log In</string>
+    <string name="go_to_register">Don\'t have an account? Register here</string>
+    <string name="error_empty_fields">Please enter both email and password</string>
+    <string name="error_invalid_credentials">Invalid email or password</string>
+    <string name="welcome_message">Welcome back, %s!</string>
+
+    <string name="register_title">Create Account</string>
+    <string name="hint_first_name">First Name</string>
+    <string name="hint_last_name">Last Name</string>
+    <string name="hint_phone">Phone Number</string>
+    <string name="hint_confirm_password">Confirm Password</string>
+    <string name="btn_register">Register</string>
+    <string name="error_passwords_dont_match">Passwords do not match!</string>
+    <string name="error_weak_password">Password must be at least 8 characters, include an uppercase letter, a digit, and a special character.</string>
+    <string name="registration_success">Registration successful!</string>
+    <string name="registration_failed">Registration failed: Server error</string>
+    <string name="connection_error">Connection error: %s</string>
+
+    <string name="dashboard_title">Main Menu</string>
+    <string name="btn_try_ar">Try AR Design</string>
+    <string name="btn_book_appointment">Book Appointment</string>
+    <string name="btn_my_appointments">My Appointments</string>
+    <string name="btn_my_profile">My Profile</string>
+    <string name="btn_logout">Log Out</string>
+
+    <!-- Submit Schedule Screen -->
+    <string name="submit_availability_title">Submit Availability</string>
+    <string name="submit_availability_subtitle">Set your available working window</string>
+    <string name="lbl_date">Date</string>
+    <string name="lbl_start_time">Start Time</string>
+    <string name="lbl_end_time">End Time</string>
+    <string name="hint_select_date">Select a date</string>
+    <string name="hint_select_start">Select start time</string>
+    <string name="hint_select_end">Select end time</string>
+    <string name="btn_pick">PICK</string>
+    <string name="btn_submit_schedule">Submit Schedule</string>
+    <string name="error_select_date">Please select a date</string>
+    <string name="error_select_start">Please select a start time</string>
+    <string name="error_select_end">Please select an end time</string>
+    <string name="error_end_before_start">End time must be after start time</string>
+    <string name="schedule_conflict">Conflicts with an existing window — pick a different time</string>
+    <string name="schedule_submitted">Availability submitted successfully!</string>
+
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>
